@@ -9,6 +9,11 @@
   status = 301
 
 [[redirects]]
+  from = "/santa"
+  to = "/santa/"
+  status = 301
+
+[[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200

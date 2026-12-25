@@ -1,0 +1,44 @@
+/* Seasonal campaign / neutral CREATYV ink and ivory, crimson for the action. */
+.dispatch.santa-hero{--paper:#fbf7ed;--muted:#eee2ce;--deep:#131310;background:var(--deep);color:var(--paper)}
+.dispatch-stage{background:#1c1a16}
+.dispatch-stage::after{background:linear-gradient(90deg,#121110fc 0%,#181612f0 23%,#1a1713a8 42%,#17151236 65%,transparent 85%),linear-gradient(0deg,#161512a8,transparent 25%,transparent 83%,#14131036)}
+.dispatch-copy h1,.dispatch-copy h1 em{color:var(--paper)}
+.dispatch-copy p{color:var(--muted)}
+.dispatch-holiday{display:inline-flex;align-items:center;gap:7px;border-radius:20px;border:1px solid #ede3c657;background:#16151186;padding:6px 10px;font-size:11px;letter-spacing:.12em;color:#f2e7cd}
+.dispatch-holiday span{background:#e1c59e;box-shadow:none}
+.dispatch-call{background:linear-gradient(114deg,#b83843,#a62835);border-color:#de8387;color:#fff5ee;border-radius:8px;box-shadow:0 12px 28px #17100dc2}
+.dispatch-call:hover{background:linear-gradient(114deg,#c4434c,#b2303d)}
+.dispatch-call::after{border-color:#ed9497;animation-duration:5s}
+.dispatch-call:active{transform:scale(.975);filter:brightness(.94)}
+.dispatch-disclosure{color:#eee0c8}
+.dispatch-tone-strip{display:grid;grid-template-columns:1fr minmax(250px,.78fr);align-items:start;gap:clamp(20px,6vw,75px);padding-block:20px 23px;border-color:#eee4cc39}
+.dispatch-tone-strip :is(.dispatch-small-bridge,.dispatch-tones) > span{color:#c9b8a0}
+.dispatch-tone-strip .dispatch-small-bridge .dispatch-business-link{justify-self:start;margin-top:5px}
+.dispatch-tone-strip .dispatch-small-bridge p{color:#ded4c3}
+.dispatch-tone-options{display:flex!important;flex-wrap:wrap;gap:6px;margin-top:3px}
+.dispatch-tone-options button{min-height:44px;padding:7px 10px;border-radius:7px;border:1px solid #e8dbc260;background:none;color:#f9ecda;font:700 13px/1.1 "DM Sans",system-ui,sans-serif;cursor:pointer}
+.dispatch-tone-options button[aria-pressed=true]{border-color:#e8dbc2;background:#e8dbc2;color:#1e1b16}
+.dispatch-tone-options button:focus-visible{outline:3px solid #ffdb9e;outline-offset:2px}
+.dispatch-tone-strip .dispatch-tone-quote{min-height:32px;margin-top:2px;color:#f2e4d2;font-style:italic}
+.creatyv-brief{background:#f4ede0;color:#231f1a}
+.creatyv-brief-kicker,.creatyv-brief h2,.creatyv-brief p{color:#2d291e}
+.creatyv-brief .dispatch-business-link{border-color:#665b46;color:#362c1e;background:transparent}
+.creatyv-brief .dispatch-business-link:hover{background:#eae1d0}
+.santa-preview-wave{min-height:39px;display:flex;justify-content:center;align-items:center;gap:5px;color:#d98d91;margin:8px 0}
+.santa-preview-wave i{display:block;width:3px;height:var(--wave,12px);background:currentColor;border-radius:4px;opacity:.55}
+.santa-preview-wave i:nth-child(2n){--wave:22px}
+.santa-preview-wave i:nth-child(3n){--wave:17px}
+.santa-preview-wave i:nth-child(5n){--wave:34px}
+.santa-preview-wave[data-wave-state=playing] i{animation:santa-wave-v7 .51s ease-in-out infinite alternate;opacity:.95}
+.santa-preview-wave[data-wave-state=playing] i:nth-child(2n){animation-delay:-.16s}
+.santa-preview-wave[data-wave-state=playing] i:nth-child(3n){animation-delay:-.32s}
+@keyframes santa-wave-v7{from{transform:scaleY(.48)}to{transform:scaleY(1)}}
+@media(max-width:760px){
+body .nav,body .nav.j-scrolled{background:#181815!important}
+.dispatch-stage{background:#1c1a17}
+.dispatch-copy{background:linear-gradient(180deg,transparent,#1c1a17 31px)}
+.dispatch-holiday{position:relative;margin-top:11px;padding:5px 9px;font-size:10px}
+.dispatch-tone-strip{grid-template-columns:1fr;gap:13px;padding-block:17px}
+.dispatch-tone-strip .dispatch-tone-quote{min-height:0}
+}
+@media(prefers-reduced-motion:reduce){.dispatch-call,.dispatch-call::after,.dispatch-scene img,.santa-preview-wave i{animation:none!important;transition:none!important}}

@@ -1,0 +1,37 @@
+/* CREATYV / December: cool editorial atmosphere, deep crimson action. */
+.dispatch.santa-hero{background:#121e32}
+.dispatch-stage{background:#15263f;min-height:clamp(620px,59vw,850px)}
+.dispatch-stage::after{background:linear-gradient(90deg,#121a30f9 0%,#172640ea 24%,#162541a8 43%,#1725421e 66%,transparent 80%),linear-gradient(0deg,#121b2ab2,transparent 27%,transparent 80%,#10192963)}
+.dispatch-copy h1{max-width:9ch;color:#fbf8ff;font-size:clamp(69px,9vw,139px);letter-spacing:-.079em;line-height:.9;margin-block:17px 20px}
+.dispatch-copy h1 em{color:#fed6cf}
+.dispatch-copy p{color:#f1e9f3}
+.dispatch-date,.dispatch-business div span{color:#f4c1c3}
+.dispatch-date span{background:#f5a4a6;box-shadow:0 0 11px #f5a4a68a}
+.dispatch-call{background:linear-gradient(113deg,#c74449,#ad2945);border-color:#f28287;color:#fff7f7}
+.dispatch-call:hover{background:linear-gradient(113deg,#d45754,#bc3456)}
+.dispatch-incoming{background:#17243bdd;border-color:#c8d0e668}
+.dispatch-indicator{background:#e8def2;color:#7b2d40}
+.dispatch-incoming small{color:#f4d6e7}
+.dispatch-business{border-color:#8191b752}
+.dispatch-business div p{margin:0;color:#ded8ed;font-size:14px;line-height:1.45}
+.dispatch-business-link{border-color:#edc8d27a}
+.creatyv-brief{background:#f6f0f2;color:#1e2434;padding:clamp(33px,6vw,78px) 0}
+.creatyv-brief-inner{width:min(87%,1320px);margin:auto;display:grid;grid-template-columns:1fr .89fr;gap:clamp(22px,6vw,85px);align-items:center}
+.creatyv-brief-kicker{font-size:11px;letter-spacing:.16em;font-weight:800;color:#892f46}
+.creatyv-brief h2{font:800 clamp(35px,5vw,70px)/1.02 "Manrope","DM Sans",system-ui,sans-serif;letter-spacing:-.068em;color:#1a2538;margin:10px 0 0}
+.creatyv-brief p{font-size:clamp(16px,1.55vw,20px);line-height:1.48;margin:0 0 10px;color:#3a4150;max-width:45ch}
+.creatyv-brief .dispatch-business-link{color:#7e2942;border-color:#8f3e56;background:transparent;margin-top:4px}
+.creatyv-brief .dispatch-business-link:hover{background:#eedfe6}
+@media(max-width:760px){
+  html{scroll-padding-top:calc(10px + env(safe-area-inset-top,0px))!important}
+  body .nav,body .nav.j-scrolled{position:relative!important;inset:auto!important;top:auto!important;left:auto!important;right:auto!important;z-index:2!important;min-height:calc(56px + env(safe-area-inset-top,0px))!important;height:auto!important;background:#172337!important;box-shadow:none!important;backdrop-filter:none!important;transform:none!important}
+  .dispatch-stage{min-height:0;background:#161f33}
+  .dispatch-scene{aspect-ratio:1.68}
+  .dispatch-scene img{object-position:73% 40%}
+  .dispatch-copy{margin-top:-29px;background:linear-gradient(180deg,transparent,#161f33 34px)}
+  .dispatch-copy h1{max-width:none;font-size:clamp(44px,10vw,68px);white-space:normal;margin:8px 0 10px}
+  .dispatch-copy p{white-space:normal;font-size:16px;max-width:34ch}
+  .dispatch-business{border-color:#8191b74f}
+  .creatyv-brief-inner{width:89%;grid-template-columns:1fr;gap:12px}
+  .creatyv-brief h2{font-size:clamp(35px,8.8vw,51px)}
+}

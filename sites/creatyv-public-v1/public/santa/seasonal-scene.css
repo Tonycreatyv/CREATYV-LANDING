@@ -1,0 +1,26 @@
+/* Campaign lockup. The main photo becomes a poster on small screens. */
+.creatyv-white .santa-motion .dispatch-scene{background:#223142;border-radius:18px}
+.creatyv-white .santa-motion .dispatch-scene img{object-position:56% 48%}
+.creatyv-white .santa-motion .dispatch-copy h1{letter-spacing:-.079em}
+@media(max-width:760px){
+ .creatyv-white .santa-motion .dispatch-stage{grid-template-rows:auto auto auto;row-gap:0}
+ .creatyv-white .santa-motion .dispatch-scene{grid-area:1/1;aspect-ratio:1.075;isolation:isolate}
+ .creatyv-white .santa-motion .dispatch-scene::after{display:block;position:absolute;content:"";inset:45% 0 0;pointer-events:none;background:linear-gradient(180deg,transparent,#090d18bd 74%,#090d18eb)}
+ .creatyv-white .santa-motion .dispatch-copy{display:contents}
+ .creatyv-white .santa-motion .dispatch-copy h1{
+   grid-area:1/1;align-self:end;position:relative;z-index:1;margin:0 15px 17px;
+   font-size:clamp(28px,8.9vw,48px);text-align:left;color:#fff;line-height:1.02;
+ }
+ .creatyv-white .santa-motion .dispatch-copy h1 em{color:inherit}
+ .creatyv-white .santa-motion .dispatch-holiday{z-index:2;left:12px;top:29px;background:#141722e0;color:#fff;border:1px solid #ffffff4a}
+ .creatyv-white .santa-motion .dispatch-holiday span{background:#ff657a}
+ .creatyv-white .santa-motion .dispatch-call{grid-area:2/1;margin-top:12px}
+ .creatyv-white .santa-motion .dispatch-disclosure{grid-area:3/1;text-align:center}
+}
+
+.channel-chat-title{display:flex;align-items:center;gap:9px;color:#25252c;line-height:1.1;font-size:clamp(1.4rem,2.6vw,2.2rem);letter-spacing:-.045em;margin:0 0 12px}
+.channel-chat-title svg{flex:none;color:#b91636}
+.channel-chat-title:focus-visible{outline:2px solid #b91636;outline-offset:4px}
+.santa-chat-next{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:#ffe1dc;text-underline-offset:4px;font-weight:700}
+.creatyv-white #demostraciones{scroll-margin-top:105px}
+@media(max-width:760px){.creatyv-white #demostraciones{scroll-margin-top:65px}}

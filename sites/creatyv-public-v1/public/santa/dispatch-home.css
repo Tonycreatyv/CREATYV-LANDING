@@ -1,0 +1,57 @@
+/* CREATYV seasonal cover / one editorial scene, not a dashboard. */
+.dispatch.santa-hero{--paper:#fff6e8;--muted:#ded2bd;--deep:#101c15;padding:0;background:var(--deep);border:0;color:var(--paper)}
+.dispatch-stage{min-height:clamp(620px,58vw,840px);position:relative;isolation:isolate;display:flex;align-items:center}
+.dispatch-scene{position:absolute;inset:0;margin:0;z-index:-2;overflow:hidden;background:#181f17}
+.dispatch-scene img{display:block;width:100%;height:100%;object-fit:cover;object-position:72% 53%}
+.dispatch-stage::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0e1c15f5 0%,#0e1a14d9 28%,#101c1382 53%,transparent 79%),linear-gradient(0deg,#101c15c9,transparent 35%,transparent 75%,#1217126d)}
+.dispatch-copy{width:min(87%,1320px);margin-inline:auto;padding-top:102px;padding-bottom:58px}
+.dispatch-date{display:flex;gap:9px;align-items:center;color:#efc78e;font-size:11px;font-weight:800;letter-spacing:.19em}
+.dispatch-date span{width:6px;height:6px;border-radius:50%;background:#f4b86c;box-shadow:0 0 11px #f4b86c80}
+.dispatch-copy h1{font:800 clamp(54px,7.5vw,111px)/.94 "Manrope","DM Sans",system-ui,sans-serif;letter-spacing:-.079em;margin:19px 0 21px;color:var(--paper);max-width:9.5em;text-wrap:balance}
+.dispatch-copy h1 em{color:#f5daa9;font-style:normal}
+.dispatch-copy p{font-size:clamp(18px,2vw,23px);line-height:1.41;max-width:32ch;margin:0 0 25px;color:var(--muted)}
+.dispatch-call{min-height:55px;display:inline-flex;align-items:center;gap:10px;background:#ad2d34;color:#fff8eb;border:1px solid #e77968;border-radius:8px;padding:13px 19px;font:800 16px "DM Sans",system-ui,sans-serif;cursor:pointer;box-shadow:0 13px 27px #0005}
+.dispatch-call:hover{background:#bf3d44}
+.dispatch-disclosure{display:block;margin-top:12px;color:#e2d0b3;font-size:12px;line-height:1.45}
+.dispatch-incoming{position:absolute;right:6.5vw;bottom:35px;display:flex;align-items:center;gap:11px;padding:10px 14px 10px 10px;background:#101f18e8;color:var(--paper);border:1px solid #e8c99758;border-radius:10px}
+.dispatch-indicator{width:38px;height:38px;background:#f2c186;color:#1f2d20;border-radius:50%;display:grid;place-items:center}
+.dispatch-incoming small{display:block;letter-spacing:.16em;font-size:9px;font-weight:800;color:#f2c186;margin-bottom:2px}
+.dispatch-incoming strong{font-size:13px}
+.dispatch-business{width:min(87%,1320px);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 0 23px}
+.dispatch-business div{display:grid;gap:4px}
+.dispatch-business div span{font-size:10px;letter-spacing:.17em;font-weight:800;color:#e7bc80}
+.dispatch-business div strong{font-size:clamp(18px,2.4vw,25px);letter-spacing:-.025em;font-weight:800}
+.dispatch-business-link{min-height:47px;display:inline-flex;align-items:center;justify-content:center;padding:10px 15px;border:1px solid #ebd2a96a;border-radius:7px;background:transparent;color:#fff5e6;font:700 14px/1.25 "DM Sans",system-ui,sans-serif;cursor:pointer;text-align:left}
+.dispatch-business-link:hover{background:#e4c28a22}
+.dispatch-call:focus-visible,.dispatch-business-link:focus-visible,.business-drawer :is(button,a):focus-visible{outline:3px solid #ffdb9e;outline-offset:3px}
+.business-drawer{position:fixed;inset:0 0 0 auto;margin:0;height:100dvh;max-height:100dvh;width:min(100vw,455px);max-width:100vw;border:0;border-inline-start:1px solid #fcdd9c3d;background:#13261c;color:#fff4e3;padding:clamp(19px,4vw,29px);box-shadow:-28px 0 70px #0008;overflow:auto}
+.business-drawer::backdrop{background:#060c08a8}
+.business-drawer-bar{display:flex;align-items:center;justify-content:space-between;gap:9px;color:#e9c692;font-size:11px;font-weight:800;letter-spacing:.14em}
+.business-drawer-bar button{display:grid;place-items:center;min-width:44px;height:44px;border:1px solid #f1d9ad57;border-radius:50%;background:none;color:inherit;font:26px/1 system-ui;cursor:pointer}
+.business-drawer h2{font:800 clamp(34px,8vw,45px)/1.05 "Manrope",system-ui,sans-serif;letter-spacing:-.06em;margin:25px 0 11px}
+.business-drawer p{font-size:15px;line-height:1.48;color:#e3d1b5}
+.business-prompts{display:grid;gap:8px;margin-top:16px}
+.business-prompts button{cursor:pointer;border:1px solid #e7c99258;border-radius:8px;background:#1b3426;color:#fff5e5;text-align:left;padding:10px 12px;min-height:49px;font:700 15px/1.3 system-ui}
+.business-prompts button[aria-pressed=true]{color:#142419;background:#f4d4a0;border-color:#f4d4a0}
+.business-answer{margin:15px 0;border-left:2px solid #e9c692;padding:6px 0 6px 13px}
+.business-answer[hidden]{display:none}
+.business-answer p{margin:5px 0 0}
+.business-next{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:19px 0 10px}
+.business-next a,.business-direct{color:#f4d4a0;text-underline-offset:4px;font-size:14px}
+.business-next button{cursor:pointer;border:0;border-radius:7px;background:#f4d4a0;color:#18261c;padding:11px 12px;font:800 14px system-ui;min-height:44px}
+@media(max-width:760px){
+.dispatch-stage{display:grid;grid-template-columns:1fr;min-height:0;padding-top:89px;background:#102017}
+.dispatch-scene{position:relative;inset:auto;order:2;aspect-ratio:1.72;margin-top:19px;z-index:0}
+.dispatch-scene img{object-position:75% 49%}
+.dispatch-stage::after{display:none}
+.dispatch-copy{order:1;width:89%;padding:0;margin-inline:auto}
+.dispatch-copy h1{font-size:clamp(44px,11vw,70px);line-height:.96;letter-spacing:-.075em;margin:13px 0 14px}
+.dispatch-copy p{font-size:16px;margin:0 0 13px;line-height:1.4;max-width:31ch}
+.dispatch-call{min-height:49px;padding:9px 15px;font-size:15px}
+.dispatch-disclosure{margin-top:8px;font-size:11px}
+.dispatch-incoming{right:5.5%;bottom:11px;padding:6px 10px 6px 7px;gap:7px}
+.dispatch-indicator{width:31px;height:31px}.dispatch-indicator svg{width:19px}.dispatch-incoming small{font-size:8px}.dispatch-incoming strong{font-size:11px}
+.dispatch-business{width:89%;align-items:flex-start;flex-direction:column;padding:15px 0 19px;gap:8px}
+.dispatch-business div strong{font-size:18px}
+}
+@media(max-width:370px){.dispatch-copy h1{font-size:40px}.dispatch-date{letter-spacing:.13em}}

@@ -1,0 +1,12 @@
+/* The recording view preserves the full CREATYV landing, with an uncrowded 16:9 poster composition. */
+body.creatyv-white .santa-poster{min-height:clamp(455px,60vh,680px)}
+.santa-poster-photo{object-position:50% 50%}
+.santa-poster::before{background:linear-gradient(90deg,#0c1311e8 0%,#0c1311b3 34%,#0d15132e 60%,transparent 77%),linear-gradient(0deg,#0c131148,transparent 45%)}
+body.creatyv-white .santa-poster-edition{background:#11241edb;border-color:#c2d9bf9e;color:#f0ffe8}
+body.creatyv-white .santa-poster h1{font-size:clamp(58px,min(7.45vw,12.5vh),125px)}
+@media(max-width:760px){
+ body.creatyv-white .santa-poster{min-height:clamp(465px,124vw,650px)}
+ .santa-poster-photo{object-position:73% 50%}
+ .santa-poster::before{background:linear-gradient(0deg,#101914 1%,#101914e0 20%,#1019146b 42%,transparent 68%)}
+ body.creatyv-white .santa-poster h1{font-size:clamp(42px,10vw,75px)}
+}

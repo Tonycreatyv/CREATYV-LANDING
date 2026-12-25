@@ -1,0 +1,27 @@
+/* Bright campaign art + flat action; no simulated physical buttons. */
+.creatyv-white .santa-motion .dispatch-scene{background:#d82336;border-radius:18px;box-shadow:none}
+.creatyv-white .santa-motion .dispatch-scene img{object-position:57% center}
+.creatyv-white .santa-motion .dispatch-scene::after{display:none}
+.creatyv-white .santa-motion .dispatch-call{
+  min-height:58px;position:relative;isolation:isolate;gap:11px;padding-inline:19px;
+  background:#c31533;border:0;border-radius:12px;box-shadow:none;
+  transition:background .18s ease,transform .18s ease;
+}
+.creatyv-white .santa-motion .dispatch-call::before,.creatyv-white .santa-motion .dispatch-call::after{content:none;animation:none}
+.creatyv-white .santa-motion .dispatch-call svg{transform-origin:50% 70%;transition:transform .2s ease}
+.creatyv-white .santa-motion .dispatch-call .santa-cta-bars{display:none}
+@media(hover:hover){
+ .creatyv-white .santa-motion .dispatch-call:hover{background:#a9102a;box-shadow:none;transform:none}
+ .creatyv-white .santa-motion .dispatch-call:hover svg{transform:rotate(-11deg)}
+}
+.creatyv-white .santa-motion .dispatch-call:active{background:#990c26;transform:scale(.985);box-shadow:none}
+@media(max-width:760px){
+ .creatyv-white .santa-motion .dispatch-stage{padding-top:17px}
+ .creatyv-white .santa-motion .dispatch-scene{aspect-ratio:1.28;border-radius:15px}
+ .creatyv-white .santa-motion .dispatch-copy h1{font-size:clamp(30px,9.3vw,53px);margin:15px 0 12px}
+ .creatyv-white .santa-motion .dispatch-holiday{top:28px;left:11px;box-shadow:none}
+ .creatyv-white .santa-motion .dispatch-call{max-width:none;width:100%;min-height:53px}
+}
+@media(prefers-reduced-motion:reduce){
+ .creatyv-white .santa-motion .dispatch-call,.creatyv-white .santa-motion .dispatch-call svg{transform:none!important;transition:none!important}
+}

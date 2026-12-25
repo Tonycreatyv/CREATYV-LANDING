@@ -1,0 +1,72 @@
+.santa-hero{--snow:#fff4e5;--quiet:#d6cabc;--red:#b3242e;background:radial-gradient(ellipse at 88% 10%,#253d2a,transparent 56%),#0e2119;color:var(--snow);padding:clamp(104px,10vw,145px) 0 clamp(38px,6vw,86px);border-bottom:1px solid #e8d8b438}
+.santa-shell,.santa-example-inner{width:min(90%,1240px);margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(26px,6vw,92px)}
+.santa-kicker{color:#e7c79d;font-size:11px;letter-spacing:.17em;font-weight:800;display:flex;align-items:center;gap:9px;line-height:1.55}
+.santa-kicker span{height:7px;width:7px;border-radius:50%;background:#e7ba80;box-shadow:0 0 12px #f4ba70}
+.santa-copy h1,.santa-example h2{font-family:Georgia,serif;font-weight:700;letter-spacing:-.041em;line-height:.99;margin:20px 0 22px;color:#fff4e5}
+.santa-copy h1{font-size:clamp(49px,6.1vw,90px)}
+.santa-copy h1 em{font-weight:400;color:#f0d7ad;font-style:normal}
+.santa-copy p,.santa-example p{font-size:clamp(16px,1.6vw,20px);line-height:1.55;color:#dbd0c2;max-width:40ch;margin:0 0 23px}
+.santa-actions{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.santa-primary{height:auto;min-height:55px;padding:12px 23px;background:#b3242e;color:#fff5e7;border:1px solid #e98187;border-radius:42px;display:inline-flex;gap:10px;justify-content:center;align-items:center;cursor:pointer;font:inherit;font-weight:800}
+.santa-primary:hover{background:#c02c36}
+.santa-primary:focus-visible,.santa-business:focus-visible,.santa-dialog button:focus-visible,.santa-tabbar button:focus-visible{outline:3px solid #ffe3a8;outline-offset:3px}
+.santa-business{color:#f3d3aa;font-size:14px;text-underline-offset:5px}
+.santa-copy small{display:block;color:#c6baa8;margin-top:15px;line-height:1.45;font-size:12px}
+.santa-art{position:relative;margin:0;isolation:isolate;border:1px solid #f3d3aa54;border-radius:18px;overflow:hidden;aspect-ratio:1.055;background:#344835;box-shadow:0 24px 70px #0005}
+.santa-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 47%}
+.santa-art figcaption{position:absolute;inset:auto 0 0;background:linear-gradient(transparent,#1c130de8);padding:25px 17px 14px;text-align:right;font-size:11px;font-weight:800;letter-spacing:.13em;color:#fff4e5}
+.santa-art figcaption span{margin-right:9px;color:#eed1a2}
+.santa-example{background:#14281e;border-bottom:1px solid #f3d3aa26;padding:clamp(35px,6vw,78px) 0;color:#fff4e5}
+.santa-example h2{font-size:clamp(33px,4.1vw,61px)}
+.santa-example .cta{color:#171912}
+.santa-board{border:1px solid #f4dcb539;border-radius:16px;background:#0e1e16;padding:clamp(15px,2vw,24px)}
+.santa-board-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;font-weight:800;margin-bottom:16px}
+.santa-board-head small{font-size:11px;font-weight:700;color:#e7c79d}
+.santa-tabbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.santa-tabbar button{padding:8px 4px;min-height:45px;border:1px solid #f3d3aa43;border-radius:8px;background:transparent;color:#e5d8c4;font:inherit;font-size:clamp(11px,1vw,14px);font-weight:700;cursor:pointer}
+.santa-tabbar button[aria-pressed=true]{background:#e6d4ae;color:#1a251b;border-color:#e6d4ae}
+.santa-detail{margin-top:15px;border-top:1px solid #fff3;padding:15px 0 0;min-height:111px}
+.santa-detail strong{font-size:15px}
+.santa-detail p{font-size:14px;margin:7px 0 0;color:#d5cbbd}
+.santa-dialog{border:1px solid #e7c79960;border-radius:20px;color:#fff4e5;background:#17281e;width:min(90vw,480px);max-height:90dvh;text-align:center;padding:19px 23px 25px;box-shadow:0 22px 80px #0009}
+.santa-dialog::backdrop{background:#070c09c9}
+.santa-dialog-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#dfc49f;font-weight:800;font-size:11px;letter-spacing:.12em;text-align:left}
+.santa-dialog-bar button{flex:none;border:1px solid #ead4b765;border-radius:50%;background:none;color:#fff4e5;width:44px;height:44px;cursor:pointer;font-size:26px}
+.santa-dialog img{margin-top:10px;border-radius:50%;object-fit:cover;object-position:50% 26%;border:1px solid #e7c799}
+.santa-dialog h2{margin:12px 0 4px;font:700 29px Georgia,serif;color:#fff4e5}
+.santa-dialog p{line-height:1.5}
+.santa-label{font-size:12px;color:#e7c799}
+.santa-transcript{text-align:left;background:#26392b;margin-top:16px;padding:9px 14px;border-radius:10px}
+.santa-transcript[hidden]{display:none}
+@media(max-width:760px){.santa-shell,.santa-example-inner{grid-template-columns:1fr;gap:24px}.santa-hero{padding-top:95px}.santa-copy h1{font-size:clamp(43px,9vw,70px);margin:12px 0 14px}.santa-copy p{margin-bottom:14px}.santa-desktop{display:none}.santa-art{aspect-ratio:1.56}.santa-art img{object-position:50% 32%}.santa-copy small{margin-top:10px}.santa-example h2{margin:10px 0 15px}}
+@media(max-width:370px){.santa-copy h1{font-size:40px}.santa-actions{gap:11px}.santa-primary{padding-inline:16px}.santa-business{font-size:13px}}
+.santa-dialog [hidden]{display:none!important}
+/* Seasonal editorial direction: one large environmental still, warm core palette. */
+.santa-hero{background:radial-gradient(ellipse at 76% 18%,#283f30 0%,#182c22 38%,#102219 72%);padding-top:clamp(109px,10vw,150px)}
+.santa-shell{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(28px,4.5vw,70px)}
+.santa-copy h1,.santa-example h2{font-family:"Manrope","DM Sans",system-ui,sans-serif;font-weight:800;line-height:1.06;letter-spacing:-.057em}
+.santa-copy h1{font-size:clamp(49px,5.45vw,83px);max-width:10ch}
+.santa-copy h1 br{display:none}
+.santa-copy p{max-width:34ch;font-size:clamp(16px,1.35vw,19px)}
+.santa-art{aspect-ratio:1.35;border-radius:9px}
+.santa-art img{object-position:center}
+.santa-art figcaption{padding:30px 18px 16px;display:flex;justify-content:space-between;font-size:11px}
+.santa-art figcaption span{font-weight:700}
+.santa-primary{border-radius:9px;background:#a72630;border-color:#c95356}
+.santa-example h2{font-size:clamp(33px,4.1vw,56px)}
+.santa-board{background:#12241b}
+.santa-demo-confirm p{font-size:15px;margin:0 0 12px;max-width:none}
+.santa-demo-fields{margin:0 0 15px;border-block:1px solid #e8d8b432;display:grid}
+.santa-demo-fields div{display:grid;grid-template-columns:minmax(90px,37%) minmax(0,1fr);align-items:baseline;gap:8px;padding:9px 0}
+.santa-demo-fields div+div{border-top:1px solid #e8d8b421}
+.santa-demo-fields dt{font-size:13px;color:#d8cbae}
+.santa-demo-fields dd{margin:0;color:#fff4e5;font-size:14px;font-weight:700}
+.santa-confirm{min-height:47px;padding:8px 14px;font-size:14px}
+.santa-demo-confirm small{display:block;margin-top:10px;color:#cfbda3;font-size:12px;line-height:1.5}
+.santa-record-heading{display:grid;gap:5px;margin-bottom:13px}
+.santa-record-heading small{color:#cfbda3}
+.santa-board [hidden]{display:none!important}
+.santa-reset{padding:8px 0;background:none;border:0;color:#ead2a7;text-decoration:underline;cursor:pointer;font:inherit;font-size:12px}
+@media(max-width:760px){.santa-shell{grid-template-columns:1fr}.santa-hero{padding-top:93px}.santa-copy h1{font-size:clamp(44px,10vw,67px);max-width:13ch}.santa-art{aspect-ratio:1.6}.santa-art img{object-position:53% 48%}.santa-copy p{margin-bottom:13px}.santa-example h2{font-size:clamp(34px,7vw,49px)}}
+@media(max-width:370px){.santa-copy h1{font-size:41px}}
+.santa-board a.santa-primary{text-decoration:none}.santa-board>.santa-actions>a.santa-business{color:#f3d3aa}
